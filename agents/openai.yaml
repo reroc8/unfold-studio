@@ -1,7 +1,7 @@
 interface:
   display_name: "HTML质量标准"
-  short_description: "按已确认的质量标准制作 HTML，统一设计、实用交互并如实验收。"
-  default_prompt: "使用 $html-quality 按已保存的质量标准制作或优化这个 HTML 页面。"
+  short_description: "把资料做成好理解、好查找的 HTML，也能改进已有页面并检查结果。"
+  default_prompt: "使用 $html-quality 制作或改进这个 HTML，让内容更好理解、更方便查找，并说明检查了什么。"
 
 policy:
   allow_implicit_invocation: true

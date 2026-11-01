@@ -66,7 +66,7 @@ cp -R SKILL.md agents assets references scripts tests "$skill_target/"
 
 ## 想了解具体规则
 
-当前规范版本为 **1.7**。
+当前规范版本为 **1.7.1**。
 
 | 从哪里看 | 能看到什么 |
 | --- | --- |
