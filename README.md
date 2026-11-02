@@ -66,7 +66,7 @@ cp -R SKILL.md agents assets references scripts tests "$skill_target/"
 
 ## 想了解具体规则
 
-当前规范版本为 **1.9.7**。精简后直接进入小节，也要看得懂必要术语、记号和条件；短定义并入当前句，详细背景按需查阅。局部变长时，合并标题、导语和提醒中重复的答案，保留有用解释。图文样例展示怎样用一句话兼顾定义与范围，不增加一套提醒卡片。原意、顺读和直达便利分别评价，首轮与修正版分开保留。
+当前规范版本为 **1.9.8**。文字润色从具体难读处入手：让动作和判断容易看清，减少空铺垫，同一概念保持同一叫法。必要解释、条件和有用对比仍保留；不为“去 AI 味”强拆句或套禁词。精简后直接进入小节也要读得懂。原意、顺读和直达便利分别评价，首轮与修正版分开保留。
 
 | 从哪里看 | 能看到什么 |
 | --- | --- |
@@ -118,6 +118,8 @@ git push
 另一台电脑先克隆仓库；已有克隆使用 `git pull --ff-only` 更新。仓库副本与已安装技能是两个目录，拉取或修改源码后，再运行上面的安装命令让 Codex 使用新版。没有配置后台自动推送。
 
 更新质量规范时，同步模板中可下载的规范附件；保持提示词预览、复制和下载内容一致。技能规则的修改应来自实际任务，不把某个样本的特殊情况变成通用限制。
+
+本次写作改进参考 shiujan 的 [Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone/tree/fe13f1a0712cd2c138b6cdc500a77927d5bf04ec) 对局部改写和保留信息的讨论，以中文指南需要重新编写条款与例子，未引入其脚本、规则表或研究数值。原项目采用 [CC BY-NC 4.0](https://github.com/larashero3-dotcom/lieflat-less-ai-tone/blob/fe13f1a0712cd2c138b6cdc500a77927d5bf04ec/LICENSE)，本项目未独立复核其语料结论。
 
 [agents/openai.yaml](agents/openai.yaml) 中的 `allow_implicit_invocation: true` 允许 Codex 自动选择本技能；它不保证每条包含 HTML 的请求都会触发。
 
