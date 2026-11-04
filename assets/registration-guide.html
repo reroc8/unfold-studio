@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>收齐了 12 张表，为什么名单只有 11 人？</title>
+<style>
+:root{--ink:#1b352d;--green:#175e49;--pale:#e2f0e7;--amber:#7a4812;--sand:#fbefd6;--rule:#d3dbd3;--paper:#fffef8;--bg:#eff2eb;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(100% - 2rem,54rem);margin:2.5rem auto}
+header,section{border-radius:1rem;padding:clamp(1.15rem,4vw,2.4rem);margin-bottom:1rem}
+header{background:#143e32;color:#fffef8}section{background:var(--paper);border:1px solid var(--rule)}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(1.85rem,5vw,3rem);line-height:1.24;max-width:19em;margin:.55rem 0 .85rem}
+h2{font-size:clamp(1.35rem,3.3vw,1.8rem);line-height:1.35;margin-bottom:.6rem}
+p+p,p+details{margin-top:.6rem}.tag{font-size:.85rem;letter-spacing:.08em}.n{color:var(--green);font-weight:750;font-size:.85rem}
+figure{background:#f5f7f0;border:1px solid var(--rule);padding:clamp(.8rem,2.3vw,1.25rem);border-radius:.65rem;margin:1rem 0 .7rem}
+figcaption{font-size:.94rem;font-weight:700;margin-bottom:.7rem}
+.route,.timeline{list-style:none;margin:0;padding:0;display:flex;align-items:stretch;gap:1.5rem}
+.route li,.timeline li{position:relative;flex:1;background:white;border:1px solid var(--rule);border-radius:.55rem;padding:.55rem .7rem;min-width:0}
+.route li:not(:last-child)::after,.timeline li:not(:last-child)::after{content:"→";position:absolute;right:-1.2rem;top:50%;transform:translateY(-50%);color:var(--green)}
+.route small,.timeline small{display:block}
+.matrix{width:100%;border-collapse:collapse;text-align:center;font-size:.95rem}
+.matrix th,.matrix td{padding:.48rem .16rem;border-bottom:1px solid var(--rule)}
+.yes,.no{font-weight:700}.yes{color:var(--green)}.no{color:var(--amber)}
+.timeline .wait{background:var(--sand)}.timeline .pass{background:var(--pale)}
+.ledger{display:grid;grid-template-columns:max-content 1fr;align-items:center;gap:.6rem .8rem}
+.strip{list-style:none;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:.17rem;margin:0;padding:0}
+.strip li{background:var(--pale);border:1px solid #9fb7a8;text-align:center;font-size:.84rem}.strip li:last-child{outline:2px solid var(--green)}.strip .waiting{background:var(--sand);color:var(--amber)}
+details{border-top:1px solid var(--rule);padding-top:.65rem}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}details p{margin-top:.5rem}
+.note{color:#486057;font-size:.92rem}
+@media(max-width:36rem){main{margin:1rem auto}.route,.timeline{flex-direction:column;gap:1.15rem}.route li:not(:last-child)::after,.timeline li:not(:last-child)::after{content:"↓";top:auto;bottom:-1.25rem;right:50%;transform:translateX(50%)}.ledger{grid-template-columns:1fr;gap:.35rem}.strip{margin-bottom:.5rem}}
+@media print{body,header,section{background:white;color:#172c25}main{width:100%;margin:0}section{padding:1rem}figure{break-inside:avoid}details>p{display:block}}
+</style>
+</head>
+<body><main>
+<header><p class="tag">班级秋游 · 虚构教学示例</p><h1>收齐了 12 张表，为什么名单只有 11 人？</h1>
+<p>班委小林收到了 12 位同学的报名表。11 份信息齐全，只有小周那份缺家长签字。小林可以说“表全收到了”，班主任此时只能把 11 人写进名单。</p></header>
+<section id="handoff"><span class="n">01 / 分工</span><h2>收表和批准，由谁来做？</h2>
+<figure><figcaption>一份表从小周手里交到哪里</figcaption><ol class="route"><li><strong>小周</strong><small>填表，交给小林</small></li><li><strong>班委小林</strong><small>登记收到，转交审核</small></li><li><strong>班主任</strong><small>按报名条件决定能否入名单</small></li></ol></figure>
+<p>想象收发室签收了一个装着申请表的信封。签收记录告诉你信封送到了，里面有没有签字，得由审核的人拆开看。这个比喻只说明收件和审核的分工。秋游报名具体查哪三项，看下一张图。</p>
+<section id="decision"><span class="n">02 / 判断</span><h2>少了哪一项，会改变结果？</h2>
+<figure><figcaption>两张表只有签字这一栏不同</figcaption><table class="matrix"><thead><tr><th scope="col">同学</th><th scope="col">姓名</th><th scope="col">活动</th><th scope="col">家长签字</th><th scope="col">审核结果</th></tr></thead><tbody>
+<tr><th scope="row">小叶</th><td>有</td><td>秋游</td><td>有</td><td class="yes">通过</td></tr>
+<tr><th scope="row">小周</th><td>有</td><td>秋游</td><td class="no">缺</td><td class="no">待补</td></tr></tbody></table></figure>
+<p>姓名说明谁参加，活动说明参加什么，签字让班主任有依据确认家长同意。这次报名三项都要齐。少一项，这份表就停在“待补”。</p></section>
+<section id="resubmit"><span class="n">03 / 补交</span><h2>签字补上了，什么时候才算通过？</h2>
+<figure><figcaption>沿 12 号表看一次补交</figcaption><ol class="timeline"><li class="wait"><strong>待补</strong><small>班主任标出缺签字，交小林退回</small></li><li><strong>补交</strong><small>小周交回签过字的 12 号表</small></li><li><strong>重审</strong><small>班主任再查这份表的三项</small></li><li class="pass"><strong>通过</strong><small>三项都齐，才把小周写进名单</small></li></ol></figure>
+<p>补交只说明材料回来了。假如小周又交了一次，签字栏还是空的呢？<strong>重审后仍是待补。</strong> 因为班主任看的是表上的内容，交了几次不影响判断。</p></section>
+<section id="count"><span class="n">04 / 核对人数</span><h2>过了一个人，怎么没多出一张表？</h2>
+<figure><figcaption>每格是一位同学的表，最右一格是小周的 12 号表</figcaption><div class="ledger"><b>首次审核</b>
+<ol class="strip" aria-label="首次审核，前十一份通过，第十二份待补"><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li class="waiting">补</li></ol><b>补齐重审后</b>
+<ol class="strip" aria-label="补齐重审后，十二份全部通过"><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li></ol></div></figure>
+<p>编号像文件夹上的标签。小周把签好的表放回 12 号文件夹，班主任更新的是里面那份表的状态。另 11 人的记录照旧，所以表始终是 12 份，通过人数从 11 变成 12。</p>
+<details><summary>换个场景自己判断：签字补了，却漏填了活动名，会怎样？</summary><p>班主任仍要查姓名、活动和签字。现在缺的是活动名，12 号表继续待补，名单仍只有 11 人。</p></details></section>
+</main></body></html>
