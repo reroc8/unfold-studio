@@ -98,13 +98,13 @@ cp -R SKILL.md agents assets references scripts tests "$skill_target/"
 
 ## 里面有什么
 
-当前规则版本为 **1.11.0**。主要方法是四句话：先弄懂读者卡在哪里；不要把原意讲丢；用场景、白话、比喻和图解把难点讲开；最后按真实阅读再检查一遍。
+当前规则版本为 **1.12.0**。主要方法是四句话：先弄懂读者卡在哪里；不要把原意讲丢；用场景、白话、比喻和图解把难点讲开；最后按真实阅读再检查一遍。
 
 | 从哪里看 | 能看到什么 |
 | --- | --- |
 | [技能说明](SKILL.md) | Codex 怎样找难点、选形式并把知识讲清楚 |
 | [写作与成品指南](references/authoring-standard.md) | 白话、场景、比喻、图解、阅读顺序和成品的详细做法 |
-| [理解样例](references/understanding-examples.md) | 同一场景怎样依次回答分工、判断、状态和数量问题 |
+| [理解样例](references/understanding-examples.md) | 怎样把一个抽象概念从一句人话展开到正常场景、反例、比喻边界和真实规则，另含同一场景回答分工、判断、状态和数量问题的示范 |
 | [图文去重样例](references/figure-text-examples.md) | 图、图注和正文各写什么，哪些重复可以合并 |
 | [采用指南](references/adoption-guide.md) | 只把方法借到其他项目时，应该带走什么 |
 | [提示词源文件](assets/unfold-prompt.txt) | 给其他 AI 的可填写制作简报 |
