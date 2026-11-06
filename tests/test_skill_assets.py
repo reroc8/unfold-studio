@@ -42,10 +42,18 @@ class SkillAssetTests(unittest.TestCase):
         self.assertEqual(embedded_download("Unfold-Studio-制作简报.txt"), PROMPT)
 
     def test_embedded_standard_download_matches_reference(self):
-        self.assertEqual(embedded_download("Unfold-Studio-制作规范.md"), STANDARD)
+        self.assertEqual(
+            embedded_download("Unfold-Studio-写作与成品指南.md"),
+            STANDARD,
+        )
 
-    def test_prompt_contains_checkable_contracts(self):
-        headings = ["1. 读者任务", "2. 内容契约", "3. 解释分工", "4. 验收记录"]
+    def test_prompt_contains_four_plain_language_steps(self):
+        headings = [
+            "1. 谁来看，要弄懂什么",
+            "2. 哪些意思不能讲歪",
+            "3. 怎么讲才容易懂",
+            "4. 怎么确认真的更好读",
+        ]
         for heading in headings:
             with self.subTest(heading=heading):
                 self.assertIn(heading, PROMPT)

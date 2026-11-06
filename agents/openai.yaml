@@ -1,7 +1,7 @@
 interface:
   display_name: "Unfold Studio · 知识展开"
-  short_description: "把密集知识变成好懂、能操作、方便回查的内容，并选对 HTML、Markdown、PDF 或幻灯片。"
-  default_prompt: "使用 $unfold-studio 把这份材料整理成适合读者使用的内容；先选对成品形式，再用白话、场景、比喻和图解讲清机制，并说明实际检查了什么。"
+  short_description: "把复杂、抽象、零散的知识变成容易理解、容易顺着读的内容。"
+  default_prompt: "使用 $unfold-studio 把这份材料讲得容易理解和阅读；先找读者会卡住的地方，再用白话、场景、比喻和图解讲清底层逻辑，并按需要选择成品形式。"
 
 policy:
   allow_implicit_invocation: true

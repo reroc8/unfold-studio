@@ -54,8 +54,8 @@ def main() -> None:
         ("<title>可修改的单文件 HTML 模板 · 示例内容</title>",
          "<title>Unfold Studio · 单文件知识展开模板</title>", "page title"),
         ("清楚的一页 / HTML 模板", "Unfold Studio / 知识展开", "brand"),
-        ("配套质量规范", "配套制作规范", "hero resource label"),
-        ("下载完整 Markdown 规范", "下载完整制作规范", "standard download label"),
+        ("配套制作规范", "配套写作指南", "hero resource label"),
+        ("下载完整制作规范", "下载写作与成品指南", "standard download label"),
         ("统一设计，清楚表达，按需展开。",
          "把知识展开，让读者看懂、能做、能查。", "footer motto"),
         ("a.download = 'HTML制作简报.txt'",
@@ -88,8 +88,8 @@ def main() -> None:
         "prompt download filename",
     )
     starter = replace_exact_once(
-        'download="HTML质量标准.md"',
         'download="Unfold-Studio-制作规范.md"',
+        'download="Unfold-Studio-写作与成品指南.md"',
         starter,
         "standard download filename",
     )
@@ -101,7 +101,7 @@ def main() -> None:
     )
     starter = replace_download_link(
         starter,
-        "Unfold-Studio-制作规范.md",
+        "Unfold-Studio-写作与成品指南.md",
         data_url(STANDARD.read_bytes(), "text/markdown;charset=utf-8"),
     )
 
