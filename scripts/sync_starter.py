@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync the canonical prompt and quality standard into the single-file starter."""
+"""Sync the Unfold Studio prompt and authoring standard into the HTML starter."""
 
 from __future__ import annotations
 
@@ -12,8 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STARTER = ROOT / "assets" / "starter.html"
-PROMPT = ROOT / "assets" / "html-quality-prompt.txt"
-STANDARD = ROOT / "references" / "quality-standard.md"
+PROMPT = ROOT / "assets" / "unfold-prompt.txt"
+STANDARD = ROOT / "references" / "authoring-standard.md"
 
 
 def data_url(content: bytes, media_type: str) -> str:
@@ -28,6 +28,15 @@ def replace_once(pattern: str, replacement: str, text: str, label: str) -> str:
     return updated
 
 
+def replace_exact_once(old: str, new: str, text: str, label: str) -> str:
+    count = text.count(old)
+    if count == 0 and new in text:
+        return text
+    if count != 1:
+        raise SystemExit(f"could not update {label}: expected one match, found {count}")
+    return text.replace(old, new, 1)
+
+
 def replace_download_link(text: str, filename: str, url: str) -> str:
     pattern = rf'(<a href=")data:[^"]*(" download="{re.escape(filename)}">)'
     updated, count = re.subn(pattern, lambda match: match.group(1) + url + match.group(2), text)
@@ -40,6 +49,21 @@ def main() -> None:
     prompt = PROMPT.read_text(encoding="utf-8")
     standard = STANDARD.read_text(encoding="utf-8")
     starter = STARTER.read_text(encoding="utf-8")
+
+    for old, new, label in [
+        ("<title>可修改的单文件 HTML 模板 · 示例内容</title>",
+         "<title>Unfold Studio · 单文件知识展开模板</title>", "page title"),
+        ("清楚的一页 / HTML 模板", "Unfold Studio / 知识展开", "brand"),
+        ("配套质量规范", "配套制作规范", "hero resource label"),
+        ("下载完整 Markdown 规范", "下载完整制作规范", "standard download label"),
+        ("统一设计，清楚表达，按需展开。",
+         "把知识展开，让读者看懂、能做、能查。", "footer motto"),
+        ("a.download = 'HTML制作简报.txt'",
+         "a.download = 'Unfold-Studio-制作简报.txt'", "brief filename"),
+        ("已请求浏览器下载 HTML制作简报.txt",
+         "已请求浏览器下载 Unfold-Studio-制作简报.txt", "brief download status"),
+    ]:
+        starter = replace_exact_once(old, new, starter, label)
 
     preview = f'<code id="task-brief">{html.escape(prompt, quote=False)}</code>'
     starter = replace_once(
@@ -57,14 +81,27 @@ def main() -> None:
         "JavaScript prompt pattern",
     )
 
+    starter = replace_exact_once(
+        'download="高质量HTML生成提示词.txt"',
+        'download="Unfold-Studio-制作简报.txt"',
+        starter,
+        "prompt download filename",
+    )
+    starter = replace_exact_once(
+        'download="HTML质量标准.md"',
+        'download="Unfold-Studio-制作规范.md"',
+        starter,
+        "standard download filename",
+    )
+
     starter = replace_download_link(
         starter,
-        "高质量HTML生成提示词.txt",
+        "Unfold-Studio-制作简报.txt",
         data_url(PROMPT.read_bytes(), "text/plain;charset=utf-8"),
     )
     starter = replace_download_link(
         starter,
-        "HTML质量标准.md",
+        "Unfold-Studio-制作规范.md",
         data_url(STANDARD.read_bytes(), "text/markdown;charset=utf-8"),
     )
 

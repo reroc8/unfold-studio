@@ -1,7 +1,7 @@
 interface:
-  display_name: "HTML质量标准"
-  short_description: "把资料做成好理解、好查找的 HTML，也能改进已有页面并检查结果。"
-  default_prompt: "使用 $html-quality 制作或改进这个 HTML，让内容更好理解、更方便查找，并说明检查了什么。"
+  display_name: "Unfold Studio · 知识展开"
+  short_description: "把密集知识变成好懂、能操作、方便回查的内容，并选对 HTML、Markdown、PDF 或幻灯片。"
+  default_prompt: "使用 $unfold-studio 把这份材料整理成适合读者使用的内容；先选对成品形式，再用白话、场景、比喻和图解讲清机制，并说明实际检查了什么。"
 
 policy:
   allow_implicit_invocation: true
