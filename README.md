@@ -66,18 +66,32 @@ cp -R SKILL.md agents assets references scripts tests "$skill_target/"
 
 ## 想了解具体规则
 
-当前规范版本为 **1.9.12**。讲一个陌生机制，先把读者带进具体场景。谁把什么交给谁？少一个条件会怎样？用不同的图分别回答，再用熟悉的事情打比方，讲清为什么。每组图文先对照读者问题、图中证据和正文必须保留的条件，图注只补读图方法、范围或关键差异。一句话已讲清且没有关系、分支或空间定位时保留文字即可。交付时能指到具体的图和例子。导航变更仍须给出实际命令、退出码和报告。
+当前规范版本为 **1.10.0**。核心做法是四张可检查的小合约：读者要完成什么、原文哪些事实与条件不能丢、每张图回答什么问题、最终用什么证据验收。复杂机制再用场景、白话、比喻和不同作用的图讲清关系；简单内容保留文字。导航变更仍须给出实际命令、退出码和报告。
 
 | 从哪里看 | 能看到什么 |
 | --- | --- |
 | [技能说明](SKILL.md) | Codex 制作和修改 HTML 时遵循的主要要求 |
 | [质量规范](references/quality-standard.md) | 内容、排版、图解、交互和交付的详细要求 |
+| [采用指南](references/adoption-guide.md) | 只把这套做法借到其他项目时，应该带哪些内容 |
 | [图文样例](references/figure-text-examples.md) | 图、图注和正文怎样分工，哪些重复可合并、哪些条件不能删 |
+| [可填写提示词](assets/html-quality-prompt.txt) | 提示词源文件；预览、复制和下载都应使用同一内容 |
 | [可直接打开的报名表示例](assets/registration-guide.html) | 跟着同一张表看收件、审核、补签和人数变化 |
 | [起始模板](assets/starter.html) | 下载后可用浏览器打开，作为排版和交互参考 |
 | [目录检查说明](references/navigation-regression.md) | 合并或重排内容后，如何检查原来的目录入口还能找到答案 |
 
 模板按需要选用。规范里提到的早期作品是设计来源，使用本技能不需要这些文件。
+
+## 只借用，不整套复制
+
+如果只是想把其中的方法用到别的项目，优先带走下面五项：
+
+1. 写清读者、用途、完成信号和范围；
+2. 改稿前列出不能丢的名称、条件、顺序、可选程度、状态和结果；
+3. 每个复杂难点写清“读者问题—图中证据—正文边界”；
+4. 分开记录文件、浏览器、交互和人工阅读的验收状态；
+5. 只有已有 HTML 改导航时，才带上目录脚本和测试。
+
+参考配色、起始模板、全部样例和所有交互都是可选资源。整套复制会把少量核心方法扩成规则墙，反而容易只写出“清楚、好读”这类不可检查的话。
 
 ## 维护这个项目
 
@@ -89,7 +103,7 @@ cp -R SKILL.md agents assets references scripts tests "$skill_target/"
 [目录检查脚本](scripts/audit_navigation.py)和[测试](tests/test_navigation.py)只使用 Python 标准库，无需安装第三方包。运行测试：
 
 ```sh
-python3 -m unittest discover -s tests -p 'test_navigation.py'
+python3 -m unittest discover -s tests -p 'test_*.py'
 ```
 
 只有合并、重排、删除章节或调整导航时才需要对比前后 HTML：
@@ -118,7 +132,13 @@ git push
 
 另一台电脑先克隆仓库；已有克隆使用 `git pull --ff-only` 更新。仓库副本与已安装技能是两个目录，拉取或修改源码后，再运行上面的安装命令让 Codex 使用新版。没有配置后台自动推送。
 
-更新质量规范时，同步模板中可下载的规范附件；保持提示词预览、复制和下载内容一致。技能规则的修改应来自实际任务，不把某个样本的特殊情况变成通用限制。
+更新质量规范或提示词时，提示词以 `assets/html-quality-prompt.txt` 为源，运行下面的同步脚本，让模板中的预览、复制和下载继续与源文件一致：
+
+```sh
+python3 scripts/sync_starter.py
+```
+
+技能规则的修改应来自实际任务，不把某个样本的特殊情况变成通用限制。
 
 本次写作改进参考 shiujan 的 [Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone/tree/fe13f1a0712cd2c138b6cdc500a77927d5bf04ec) 对局部改写和保留信息的讨论，以中文指南需要重新编写条款与例子，未引入其脚本、规则表或研究数值。原项目采用 [CC BY-NC 4.0](https://github.com/larashero3-dotcom/lieflat-less-ai-tone/blob/fe13f1a0712cd2c138b6cdc500a77927d5bf04ec/LICENSE)，本项目未独立复核其语料结论。
 
