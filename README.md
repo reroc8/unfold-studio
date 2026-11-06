@@ -98,12 +98,13 @@ cp -R SKILL.md agents assets references scripts tests "$skill_target/"
 
 ## 里面有什么
 
-当前规则版本为 **1.10.0**。主要做法是四张可检查的小合约：读者要完成什么、原资料哪些事实和条件不能丢、每个难点用什么解释、最后拿什么证据验收。
+当前规则版本为 **1.11.0**。主要做法是四张可检查的小合约：读者要完成什么、原资料哪些事实和条件不能丢、每个难点用什么解释、最后拿什么证据验收。影响含义的改写还要留下逐项内容证据。
 
 | 从哪里看 | 能看到什么 |
 | --- | --- |
 | [技能说明](SKILL.md) | Codex 选择成品、解释知识和交付检查的主流程 |
 | [制作规范](references/authoring-standard.md) | 内容保真、局部阅读负担、图解、HTML 排版交互和验收细则 |
+| [内容证据账本](references/change-contract.md) | 改稿时逐项记录原文、成品、改变依据和脚本检查结果 |
 | [理解样例](references/understanding-examples.md) | 同一场景怎样依次回答分工、判断、状态和数量问题 |
 | [图文去重样例](references/figure-text-examples.md) | 图、图注和正文各写什么，哪些重复可以合并 |
 | [采用指南](references/adoption-guide.md) | 只把方法借到其他项目时，应该带走什么 |
@@ -117,7 +118,7 @@ cp -R SKILL.md agents assets references scripts tests "$skill_target/"
 1. 写清读者、用途、完成信号和材料范围。
 2. 改稿前列出不能丢的名称、条件、顺序、可选程度、状态和结果。
 3. 每个复杂难点写清“读者问题—图中证据—正文保留的边界”。
-4. 分开记录文件、真实渲染、交互和人工阅读的验收状态。
+4. 影响含义的改写逐项记录原文证据、成品证据，并分开记录脚本、真实渲染、交互和人工阅读状态。
 
 配色、模板、样例和全部规则都是按需资源。整套复制容易变成规则墙；真正有用的是让模型交付可检查的对象、场景、图和证据。
 
@@ -144,6 +145,16 @@ python3 scripts/audit_navigation.py before.html after.html --report navigation-r
 返回码：`0` 静态通过；`1` 确定存在回退；`2` 需要人工复核或结构暂不支持。
 
 静态检查不证明浏览器画面、键盘操作、窄屏或打印效果。未验证的部分照实记录。
+
+已有材料发生会影响含义或操作的改写时，再运行内容合同检查：
+
+```sh
+python3 scripts/audit_change_contract.py change-contract.json \
+  --output after.html \
+  --report change-report.json
+```
+
+这里也有返回码：`0` 账本结构和字面证据通过；`1` 确定缺少证据或格式错误；`2` 需要人工复核。返回码 `0` 不证明语义相同、页面正常或读者一定看得懂。
 
 </details>
 

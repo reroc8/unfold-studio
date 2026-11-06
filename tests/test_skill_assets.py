@@ -50,6 +50,11 @@ class SkillAssetTests(unittest.TestCase):
             with self.subTest(heading=heading):
                 self.assertIn(heading, PROMPT)
 
+    def test_prompt_contains_change_contract_trigger(self):
+        self.assertIn("change-contract.json", PROMPT)
+        self.assertIn("audit_change_contract.py", PROMPT)
+        self.assertIn("changed`、`added`、`omitted", PROMPT)
+
 
 if __name__ == "__main__":
     unittest.main()
