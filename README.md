@@ -132,7 +132,7 @@ HTML 发生章节合并、重排、删除、入口移动或跳转变化时，才
 
 ```sh
 python3 -m unittest discover -s tests -p 'test_*.py'
-python3 /Users/gao/.codex/skills/.system/skill-creator/scripts/quick_validate.py .
+python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" .
 ```
 
 只有 HTML 导航发生变化时，才对比修改前后的文件：
