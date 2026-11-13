@@ -175,5 +175,3 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 ## 来源与边界
 
 制作方法参考了 Diátaxis 对教程和任务指南的区分、Impeccable 的 clarify 做法、Vercel 界面规则，以及 Lieflat Charts 和 Lieflat Less AI Tone 对图文分工与保留信息的讨论。这里只吸收适合中文知识整理的判断，没有复制这些项目的整套模板、脚本或语料结论。
-
-项目原名 `html-quality`。更名后，GitHub 旧地址会由 GitHub 重定向；安装新版时会把旧技能目录备份，避免重复加载。
