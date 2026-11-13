@@ -19,10 +19,10 @@
 </p>
 
 <p align="center">
-  <a href="#example">先看例子</a> ·
-  <a href="#start">直接开始</a> ·
-  <a href="#outputs">选择载体</a> ·
-  <a href="#install">安装技能</a>
+  <a href="#user-content-example">先看例子</a> ·
+  <a href="#user-content-start">直接开始</a> ·
+  <a href="#user-content-outputs">选择载体</a> ·
+  <a href="#user-content-install">安装技能</a>
 </p>
 
 ---
