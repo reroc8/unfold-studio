@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430" role="img" aria-labelledby="title desc">
+  <title id="title">Unfold Studio 的四步理解路径</title>
+  <desc id="desc">四步依次是：找到卡点、先说人话、把关系摊开、回到真实规则。场景和图按需使用。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0l10 5-10 5z" fill="#6d8065"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="430" rx="28" fill="#f3f3ec"/>
+  <text x="70" y="58" fill="#1d624d" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="2.4">HOW IT UNFOLDS</text>
+  <text x="70" y="91" fill="#193730" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="650">先把关系讲通，再决定用什么形式承载</text>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="70" y="122" width="310" height="230" rx="20" fill="#fffefa" stroke="#dce2d7"/>
+    <text x="94" y="158" fill="#8a997f" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">01 / FIND</text>
+    <rect x="94" y="178" width="62" height="54" rx="15" fill="#edf2e8"/>
+    <circle cx="119" cy="201" r="12" fill="none" stroke="#1d624d" stroke-width="3"/>
+    <path d="M128 210l10 10" stroke="#1d624d" stroke-width="3" stroke-linecap="round"/>
+    <text x="176" y="213" fill="#193730" font-size="23" font-weight="650">找到卡点</text>
+    <text x="94" y="269" fill="#617169" font-size="16">
+      <tspan x="94" dy="0">是术语没落地、关系太乱、</tspan>
+      <tspan x="94" dy="29">步骤断线，还是内容太长？</tspan>
+    </text>
+    <path d="M118 321h214" stroke="#dce2d7"/>
+    <text x="118" y="343" fill="#365b2e" font-size="14">先找对问题</text>
+
+    <rect x="430" y="122" width="310" height="230" rx="20" fill="#fffefa" stroke="#dce2d7"/>
+    <text x="454" y="158" fill="#8a997f" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">02 / SAY</text>
+    <rect x="454" y="178" width="62" height="54" rx="15" fill="#edf2e8"/>
+    <path d="M470 193h30v20h-18l-7 9v-9h-5z" fill="none" stroke="#1d624d" stroke-width="2.6" stroke-linejoin="round"/>
+    <text x="536" y="213" fill="#193730" font-size="23" font-weight="650">先说人话</text>
+    <text x="454" y="269" fill="#617169" font-size="16">
+      <tspan x="454" dy="0">谁在什么情况下做了什么，</tspan>
+      <tspan x="454" dy="29">得到什么，少了什么会怎样？</tspan>
+    </text>
+    <path d="M478 321h214" stroke="#dce2d7"/>
+    <text x="478" y="343" fill="#365b2e" font-size="14">一句能复述的主干</text>
+
+    <rect x="790" y="122" width="310" height="230" rx="20" fill="#fffefa" stroke="#dce2d7"/>
+    <text x="814" y="158" fill="#8a997f" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">03 / UNFOLD</text>
+    <rect x="814" y="178" width="62" height="54" rx="15" fill="#edf2e8"/>
+    <circle cx="828" cy="196" r="7" fill="#1d624d"/>
+    <circle cx="862" cy="196" r="7" fill="#d8c690"/>
+    <circle cx="845" cy="217" r="7" fill="#1d624d"/>
+    <path d="M833 200l8 11M857 200l-8 11" stroke="#7e9875" stroke-width="2"/>
+    <text x="896" y="213" fill="#193730" font-size="23" font-weight="650">把关系摊开</text>
+    <text x="814" y="269" fill="#617169" font-size="16">
+      <tspan x="814" dy="0">场景、正例反例、比喻和图</tspan>
+      <tspan x="814" dy="29">各回答一个具体问题。</tspan>
+    </text>
+    <path d="M838 321h214" stroke="#dce2d7"/>
+    <text x="838" y="343" fill="#365b2e" font-size="14">图只用来减少回找</text>
+
+    <rect x="1150" y="122" width="380" height="230" rx="20" fill="#143e32"/>
+    <text x="1174" y="158" fill="#bcd0b8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">04 / RETURN</text>
+    <rect x="1174" y="178" width="62" height="54" rx="15" fill="#1b493b"/>
+    <path d="M1189 194l5 5 9-11M1189 211l5 5 9-11M1189 228h25" fill="none" stroke="#ded0a3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1256" y="213" fill="#fffdf5" font-size="23" font-weight="650">回到真实规则</text>
+    <text x="1174" y="269" fill="#d8e5d3" font-size="16">
+      <tspan x="1174" dy="0">保留名称、条件、边界、</tspan>
+      <tspan x="1174" dy="29">状态和操作结果。</tspan>
+    </text>
+    <path d="M1198 321h288" stroke="#75926f"/>
+    <text x="1198" y="343" fill="#ded0a3" font-size="14">比喻到这里停止</text>
+  </g>
+
+  <path d="M384 236h38" stroke="#6d8065" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <path d="M744 236h38" stroke="#6d8065" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <path d="M1104 236h38" stroke="#6d8065" stroke-width="2.4" marker-end="url(#arrow)"/>
+
+  <text x="70" y="400" fill="#617169" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">场景、比喻和图按需出现；一句话能说清时保留文字。</text>
+  <circle cx="1510" cy="395" r="5" fill="#d8c690"/>
+</svg>

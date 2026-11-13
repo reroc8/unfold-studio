@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+  <title id="title">Unfold Studio：把复杂材料讲成一条看得懂的路</title>
+  <desc id="desc">深绿色封面。左侧是 Unfold Studio 的名称和定位，右侧对比一堆并排术语与一条清楚的阅读路线。</desc>
+  <defs>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#fffdf5" stroke-opacity=".035"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d624d"/>
+      <stop offset="1" stop-color="#143e32"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="560" rx="34" fill="url(#glow)"/>
+  <rect width="1600" height="560" rx="34" fill="url(#grid)"/>
+  <circle cx="760" cy="-70" r="270" fill="#2e735c" opacity=".22"/>
+
+  <g transform="translate(88 70)">
+    <rect width="42" height="42" rx="11" fill="#f3f3ec"/>
+    <rect x="11" y="10" width="20" height="23" rx="4" fill="none" stroke="#1d624d" stroke-width="2.2"/>
+    <path d="M16 16h10M16 21h10M16 26h6" stroke="#1d624d" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="33" cy="9" r="4.5" fill="#d8c690"/>
+  </g>
+  <text x="148" y="99" fill="#f4f1e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" letter-spacing="3.1">UNFOLD STUDIO / CODEX SKILL</text>
+
+  <text x="88" y="205" fill="#fffdf5" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="68" font-weight="650" letter-spacing="-2">把复杂材料，</text>
+  <text x="88" y="286" fill="#ded0a3" font-family="Songti SC, STSong, Georgia, serif" font-size="64" font-weight="600">讲成一条看得懂的路。</text>
+  <text x="88" y="357" fill="#d8e5d3" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="23">
+    <tspan x="88" dy="0">白话、场景、比喻和图解，</tspan>
+    <tspan x="88" dy="38">都服务于真正理解。</tspan>
+  </text>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="88" y="430" width="504" height="54" rx="27" fill="#1b493b" stroke="#75926f"/>
+    <text x="114" y="464" fill="#e8eee0" font-size="16" font-weight="600">HTML / MARKDOWN / PDF / SLIDES</text>
+    <circle cx="562" cy="457" r="5" fill="#d8c690"/>
+    <text x="610" y="464" fill="#bcd0b8" font-size="15">按阅读目的选择载体</text>
+  </g>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="916" y="62" width="600" height="436" rx="26" fill="#fffefa" stroke="#8da88c" stroke-width="2"/>
+    <text x="956" y="112" fill="#193730" font-size="22" font-weight="650">同一份材料，两种阅读体验</text>
+    <text x="956" y="143" fill="#617169" font-size="14">理解发生在信息重新建立关系之后</text>
+
+    <rect x="956" y="174" width="222" height="274" rx="18" fill="#edf2e8"/>
+    <text x="978" y="207" fill="#617169" font-size="13" font-weight="650" letter-spacing="1.2">材料原本是…</text>
+
+    <path d="M1004 257 C1045 218 1086 306 1124 250 C1162 193 1182 320 1213 275" fill="none" stroke="#9aac8f" stroke-width="2" stroke-dasharray="6 7"/>
+    <g transform="rotate(-4 1013 233)">
+      <rect x="977" y="226" width="72" height="38" rx="9" fill="#fffefa" stroke="#8da88c"/>
+      <text x="993" y="251" fill="#365b2e" font-size="15" font-weight="600">术语</text>
+    </g>
+    <g transform="rotate(4 1120 250)">
+      <rect x="1078" y="229" width="80" height="38" rx="9" fill="#fff4dd" stroke="#d7bd8b"/>
+      <text x="1096" y="254" fill="#86581c" font-size="15" font-weight="600">条件</text>
+    </g>
+    <g transform="rotate(3 1020 309)">
+      <rect x="986" y="287" width="68" height="38" rx="9" fill="#fff4dd" stroke="#d7bd8b"/>
+      <text x="1003" y="312" fill="#86581c" font-size="15" font-weight="600">分支</text>
+    </g>
+    <g transform="rotate(-3 1123 318)">
+      <rect x="1081" y="297" width="80" height="38" rx="9" fill="#fffefa" stroke="#8da88c"/>
+      <text x="1098" y="322" fill="#365b2e" font-size="15" font-weight="600">例子</text>
+    </g>
+    <g transform="rotate(2 1027 381)">
+      <rect x="991" y="360" width="72" height="38" rx="9" fill="#fffefa" stroke="#8da88c"/>
+      <text x="1008" y="385" fill="#365b2e" font-size="15" font-weight="600">步骤</text>
+    </g>
+    <g transform="rotate(-2 1128 392)">
+      <rect x="1090" y="371" width="76" height="38" rx="9" fill="#fff4dd" stroke="#d7bd8b"/>
+      <text x="1107" y="396" fill="#86581c" font-size="15" font-weight="600">边界</text>
+    </g>
+
+    <g transform="translate(1190 285)">
+      <circle cx="27" cy="27" r="27" fill="#1d624d"/>
+      <path d="M17 27h20M30 19l8 8-8 8" fill="none" stroke="#fffdf5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <rect x="1258" y="174" width="218" height="274" rx="18" fill="#fff4dd"/>
+    <text x="1280" y="207" fill="#86581c" font-size="13" font-weight="650" letter-spacing="1.2">读者得到的是…</text>
+    <path d="M1312 251V401" stroke="#d0b274" stroke-width="2"/>
+    <g>
+      <circle cx="1312" cy="252" r="17" fill="#1d624d"/>
+      <text x="1307" y="258" fill="#fffdf5" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">01</text>
+      <text x="1341" y="258" fill="#193730" font-size="15" font-weight="650">先知道在讲什么</text>
+    </g>
+    <g>
+      <circle cx="1312" cy="326" r="17" fill="#1d624d"/>
+      <text x="1307" y="332" fill="#fffdf5" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">02</text>
+      <text x="1341" y="332" fill="#193730" font-size="15" font-weight="650">再明白为什么</text>
+    </g>
+    <g>
+      <circle cx="1312" cy="400" r="17" fill="#1d624d"/>
+      <text x="1307" y="406" fill="#fffdf5" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">03</text>
+      <text x="1341" y="406" fill="#193730" font-size="15" font-weight="650">需要时回来查</text>
+    </g>
+  </g>
+</svg>

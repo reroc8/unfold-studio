@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900" role="img" aria-labelledby="title desc">
+  <title id="title">Unfold Studio：把复杂材料讲成一条看得懂的路</title>
+  <desc id="desc">窄屏封面。上方是项目定位，下方把分散术语整理为三步阅读路线。</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#fffdf5" stroke-opacity=".035"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d624d"/>
+      <stop offset="1" stop-color="#143e32"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="900" rx="34" fill="url(#bg)"/>
+  <rect width="800" height="900" rx="34" fill="url(#grid)"/>
+  <circle cx="746" cy="20" r="210" fill="#2e735c" opacity=".18"/>
+
+  <g transform="translate(52 48)">
+    <rect width="40" height="40" rx="11" fill="#f3f3ec"/>
+    <rect x="10" y="9" width="20" height="23" rx="4" fill="none" stroke="#1d624d" stroke-width="2.2"/>
+    <path d="M15 15h10M15 20h10M15 25h6" stroke="#1d624d" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="33" cy="9" r="4.5" fill="#d8c690"/>
+  </g>
+  <text x="108" y="75" fill="#f4f1e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" letter-spacing="2.4">UNFOLD STUDIO / CODEX SKILL</text>
+
+  <text x="52" y="188" fill="#fffdf5" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="54" font-weight="650" letter-spacing="-1.5">把复杂材料，</text>
+  <text x="52" y="252" fill="#ded0a3" font-family="Songti SC, STSong, Georgia, serif" font-size="48" font-weight="600">讲成一条看得懂的路。</text>
+  <text x="52" y="315" fill="#d8e5d3" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="26">
+    <tspan x="52" dy="0">白话、场景、比喻和图解，</tspan>
+    <tspan x="52" dy="39">都服务于真正理解。</tspan>
+  </text>
+
+  <rect x="52" y="388" width="696" height="472" rx="28" fill="#fffefa" stroke="#8da88c" stroke-width="2"/>
+  <text x="86" y="437" fill="#193730" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="650">理解，不只是读完</text>
+  <text x="86" y="469" fill="#617169" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17">而是把信息重新连成一条能走通的路</text>
+
+  <rect x="86" y="500" width="628" height="122" rx="18" fill="#edf2e8"/>
+  <text x="108" y="531" fill="#617169" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="650" letter-spacing="1">材料原本是…</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600">
+    <rect x="108" y="551" width="112" height="46" rx="10" fill="#fffefa" stroke="#8da88c"/>
+    <text x="148" y="581" fill="#365b2e">术语</text>
+    <rect x="241" y="551" width="112" height="46" rx="10" fill="#fff4dd" stroke="#d7bd8b"/>
+    <text x="281" y="581" fill="#86581c">条件</text>
+    <rect x="374" y="551" width="112" height="46" rx="10" fill="#fff4dd" stroke="#d7bd8b"/>
+    <text x="414" y="581" fill="#86581c">分支</text>
+    <rect x="507" y="551" width="112" height="46" rx="10" fill="#fffefa" stroke="#8da88c"/>
+    <text x="547" y="581" fill="#365b2e">例子</text>
+    <rect x="640" y="551" width="52" height="46" rx="10" fill="#fffefa" stroke="#8da88c"/>
+    <text x="654" y="581" fill="#365b2e">边界</text>
+  </g>
+
+  <g transform="translate(373 635)">
+    <circle cx="27" cy="27" r="27" fill="#1d624d"/>
+    <path d="M27 15v24M19 31l8 8 8-8" fill="none" stroke="#fffdf5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <rect x="86" y="692" width="628" height="148" rx="18" fill="#fff4dd"/>
+  <text x="108" y="724" fill="#86581c" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="650" letter-spacing="1">读者得到的是…</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <path d="M166 760H634" stroke="#d0b274" stroke-width="2"/>
+    <circle cx="166" cy="760" r="20" fill="#1d624d"/>
+    <text x="158" y="767" fill="#fffdf5" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">01</text>
+    <text x="166" y="806" text-anchor="middle" fill="#193730" font-size="18" font-weight="650">先知道在讲什么</text>
+
+    <circle cx="400" cy="760" r="20" fill="#1d624d"/>
+    <text x="392" y="767" fill="#fffdf5" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">02</text>
+    <text x="400" y="806" text-anchor="middle" fill="#193730" font-size="18" font-weight="650">再明白为什么</text>
+
+    <circle cx="634" cy="760" r="20" fill="#1d624d"/>
+    <text x="626" y="767" fill="#fffdf5" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">03</text>
+    <text x="634" y="806" text-anchor="middle" fill="#193730" font-size="18" font-weight="650">需要时回来查</text>
+  </g>
+</svg>

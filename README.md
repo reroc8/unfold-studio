@@ -1,37 +1,72 @@
-# Unfold Studio
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/readme-hero-mobile.svg">
+    <img src="assets/readme-hero.svg" alt="Unfold Studio：把复杂材料讲成一条看得懂的路" width="100%">
+  </picture>
+</p>
 
-**把复杂、抽象、零散的材料，变成看得懂、读得下去、方便回查的内容。**
+<h1 align="center">Unfold Studio</h1>
 
-Unfold Studio 是一个给 Codex 使用的知识展开技能。你把说明书、课程材料、会议记录、产品文档或一组零散链接交给它，它会先找读者最可能卡住的地方，再用白话、场景、比喻、图解和合理的阅读顺序把内容讲开。
+<p align="center">
+  <strong>让复杂、抽象、零散的材料，变得好懂、好读、方便回查。</strong>
+</p>
 
-HTML 只是常用载体之一。聊天回答、Markdown、PDF 和幻灯片都可以使用，具体选什么取决于读者要阅读、编辑、查找、打印还是听你讲解。
+<p align="center">
+  <kbd>Codex Skill</kbd>&nbsp;&nbsp;
+  <kbd>v1.12.0</kbd>&nbsp;&nbsp;
+  <kbd>中文</kbd>&nbsp;&nbsp;
+  <kbd>HTML 只是可选载体</kbd>
+</p>
 
-## 一个例子，先看它怎么工作
+<p align="center">
+  <a href="#example">先看例子</a> ·
+  <a href="#start">直接开始</a> ·
+  <a href="#outputs">选择载体</a> ·
+  <a href="#install">安装技能</a>
+</p>
 
-> **原句：**“缓存是位于 CPU 与内存之间的高速存储。”
->
-> **展开后：**处理器要反复读同一段指令或数据。它先去离自己最近的小柜子拿副本；有就直接用，没有再去更大、更远的内存取，并把副本放回小柜子。它离处理器近，所以不用每次都跑到更远的内存，这就是“快”的原因。命中、未命中、容量淘汰和一致性边界，仍然要按真实机制讲清。
+---
 
-这段展开先补“谁在做什么”，再用熟悉的取物场景解释原因，最后回到真实术语和限制。只把“高速存储”改成“临时存储”，读者还是在猜。
+Unfold Studio 是一个给 Codex 使用的知识展开技能。你给它说明书、课程材料、会议记录、产品文档或一组零散链接，它会先找读者最可能卡住的地方，再用白话、场景、比喻、图解和合理的阅读顺序把内容讲开。
 
-```mermaid
-flowchart LR
-  A["一份难读的材料"] --> B["找到读者真正卡住的地方"]
-  B --> C["先用一句人话说清它在做什么"]
-  C --> D["用场景、正反例、比喻或图解展开"]
-  D --> E["回到真实名称、条件、边界和结果"]
-  E --> F["选择合适载体：聊天、Markdown、HTML、PDF 或幻灯片"]
-```
+聊天回答、Markdown、HTML、PDF 和幻灯片都可以作为成品。具体选什么，取决于读者要阅读、编辑、查找、打印还是听你讲解。
 
-场景、比喻和图都按需使用。它们要回答具体问题，不能为了“看起来丰富”重复正文。
+<a name="example"></a>
+
+## 同一句话，怎样变得好懂
+
+下面还是讲 CPU 缓存，但先让人看见“处理器去近处取副本”的过程，再回到命中、淘汰和一致性这些真实规则。
+
+| 原来的定义 | 展开后的理解 |
+| --- | --- |
+| “缓存是位于 CPU 与内存之间的高速存储。” | 处理器要反复读同一段指令或数据。它先去离自己最近的小柜子拿副本；有就直接用，没有再去更大、更远的内存取，并把副本放回小柜子。它离处理器近，所以不用每次都跑到更远的内存，这就是“快”的原因。 |
+
+白话没有替代技术内容。命中、未命中、容量淘汰和一致性边界仍然要按真实机制讲清；只把“高速存储”改成“临时存储”，读者还是在猜。
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/readme-flow-mobile.svg">
+    <img src="assets/readme-flow.svg" alt="Unfold Studio 的四步理解路径：找到卡点、先说人话、把关系摊开、回到真实规则" width="100%">
+  </picture>
+</p>
+
+场景、比喻和图按需出现。它们要回答具体问题，不能为了看起来丰富而重复正文。
 
 ## 成品是什么样
 
-![Unfold Studio 示例：用报名表讲清收件、审核和名单变化](assets/registration-guide-preview.png)
+<p align="center">
+  <img src="assets/registration-guide-preview.png" alt="Unfold Studio 示例：用报名表讲清收件、审核和名单变化" width="92%">
+</p>
 
-这个示例把同一个报名场景拆成几层：先看一份表经过谁的手，再看缺一项为什么会改变结果，最后回到人数计算。图片用来回答关系问题，正文保留条件和结论。
+同一个报名场景被拆成几层：先看一份表经过谁的手，再看缺一项为什么会改变结果，最后回到人数计算。图负责呈现关系，正文保留条件和结论。
 
-[查看或下载示例 HTML](assets/registration-guide.html)；下载到本地后用浏览器打开，才能看到完整布局和交互。
+<p align="center">
+  <a href="assets/registration-guide.html"><strong>查看完整示例 HTML</strong></a>
+</p>
+
+下载到本地后用浏览器打开，才能看到完整布局和交互。
+
+<a name="start"></a>
 
 ## 直接开始
 
@@ -43,9 +78,9 @@ flowchart LR
 保留原文的条件、范围和操作结果。先直接回答，不必自动生成网页。
 ```
 
-需要长期编辑时，把“HTML”换成 Markdown；需要分发时换成 PDF；需要现场讲解时换成幻灯片。
+需要长期编辑时，把 HTML 换成 Markdown；需要分发时换成 PDF；需要现场讲解时换成幻灯片。
 
-## 它适合哪些材料
+### 它适合哪些材料
 
 - 每个字都认识，但连起来不知道在说什么的术语型文档。
 - 角色、分支、状态和交接关系缠在一起的机制说明。
@@ -53,7 +88,9 @@ flowchart LR
 - 很长、很散，读者找不到重点也回不到原处的资料。
 - 已经能看、但某些段落绕、重复或过时的页面。
 
-它也会修改已有成品，但先找真实的理解、操作和查找问题。不为了缩短字数删掉必要解释，也不为了做出“成品感”改变原有功能。
+修改已有成品时，它先找真实的理解、操作和查找问题。不为了缩短字数删掉必要解释，也不为了做出“成品感”改变原有功能。
+
+<a name="outputs"></a>
 
 ## 能输出什么
 
@@ -67,12 +104,14 @@ flowchart LR
 
 载体可以变，目标不变：让读者少猜、少绕、少回找，而且没有把原意讲歪。
 
+<a name="install"></a>
+
 ## 安装
 
-先下载或克隆本仓库，再在仓库目录执行下面的命令。已经装过旧版的会先备份；旧名称 `html-quality` 也会移出技能目录，避免同时加载两套叫法。
+先下载或克隆本仓库，再在仓库目录执行安装命令。已经装过旧版的会先备份；旧名称 `html-quality` 也会移出技能目录，避免同时加载两套叫法。
 
 <details>
-<summary>展开安装命令</summary>
+<summary><strong>展开安装命令</strong></summary>
 
 ```sh
 (
@@ -105,8 +144,6 @@ cp -R SKILL.md agents assets references scripts tests "$skill_target/"
 
 ## 项目里有什么
 
-当前版本为 **1.12.0**。技能的主线只有四件事：先看读者卡在哪里；不要把原意讲丢；用白话、场景、比喻和必要的图把难点讲开；最后按真实阅读再检查一遍。
-
 | 文件 | 内容 |
 | --- | --- |
 | [技能说明](SKILL.md) | Codex 怎样找难点、选载体并把内容讲清楚 |
@@ -121,7 +158,7 @@ cp -R SKILL.md agents assets references scripts tests "$skill_target/"
 ## 维护
 
 <details>
-<summary>运行检查</summary>
+<summary><strong>运行检查</strong></summary>
 
 导航脚本和测试只使用 Python 标准库：
 
@@ -143,7 +180,7 @@ python3 scripts/audit_navigation.py before.html after.html --report navigation-r
 </details>
 
 <details>
-<summary>修改和同步</summary>
+<summary><strong>修改和同步</strong></summary>
 
 在源码仓库修改、测试、提交并推送：
 
@@ -166,7 +203,7 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 </details>
 
 <details>
-<summary>技能触发方式</summary>
+<summary><strong>技能触发方式</strong></summary>
 
 [agents/openai.yaml](agents/openai.yaml) 中的 `allow_implicit_invocation: true` 允许 Codex 根据任务自动选择这个技能；它不保证每条包含“解释”“知识”或“HTML”字样的请求都会触发。需要明确指定时，在提示词里写 `$unfold-studio`。
 
