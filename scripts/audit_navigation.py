@@ -141,7 +141,42 @@ def select_navigation(doc, nav_id):
     return candidates[0], None
 
 
-def entries_for(nav):
+def accessible_text(node):
+    """Read simple visible link content; this is not a full accessible-name algorithm."""
+    if node.tag in SKIP_TEXT or "hidden" in node.attrs:
+        return ""
+    if (node.attrs.get("aria-hidden") or "").lower() == "true":
+        return ""
+    if node.tag == "img":
+        return (node.attrs.get("alt") or "").strip()
+    parts = [accessible_text(child) if isinstance(child, Node) else child
+             for child in node.children]
+    return " ".join(" ".join(parts).split())
+
+
+def navigation_label(link, doc):
+    labelledby = link.attrs.get("aria-labelledby")
+    if labelledby is not None:
+        refs = labelledby.split()
+        labels = []
+        for ident in refs:
+            matches = doc.ids.get(ident, [])
+            if len(matches) != 1:
+                return None
+            label = matches[0].text().strip()
+            if not label:
+                return None
+            labels.append(label)
+        return " ".join(labels) if labels else None
+    if "aria-label" in link.attrs:
+        return (link.attrs.get("aria-label") or "").strip()
+    label = accessible_text(link).strip()
+    if not label and "hidden" in link.attrs:
+        label = link.text().strip()
+    return label
+
+
+def entries_for(nav, doc):
     anchors = [n for n in nav.descendants() if fragment(n)]
     entries = []
     for link in anchors:
@@ -160,7 +195,7 @@ def entries_for(nav):
                 if candidate is not None:
                     parent = fragment(candidate)
                     break
-        entries.append({"target": fragment(link), "label": link.text(),
+        entries.append({"target": fragment(link), "label": navigation_label(link, doc),
                         "depth": max(1, len(lists)), "parent": parent})
     return entries
 
@@ -207,9 +242,9 @@ def audit(before_html, after_html, mapping=None, before_nav=None, after_nav=None
     if error:
         issue("review_required", "navigation_selection", "after: " + error)
     if bnav is not None:
-        report["before_entries"] = entries_for(bnav)
+        report["before_entries"] = entries_for(bnav, before)
     if anav is not None:
-        report["after_entries"] = entries_for(anav)
+        report["after_entries"] = entries_for(anav, after)
     if bnav is None or anav is None:
         return finish()
     old_entries, new_entries = report["before_entries"], report["after_entries"]
@@ -228,8 +263,10 @@ def audit(before_html, after_html, mapping=None, before_nav=None, after_nav=None
             if ident in by_id:
                 issue("review_required", "duplicate_navigation_target", f"{name}: {ident!r} has more than one navigation entry.")
             by_id.setdefault(ident, entry)
-            if not entry["label"]:
-                issue("errors", "empty_entry_label", f"{name}: navigation entry {ident!r} has no text label.")
+            if entry["label"] is None:
+                issue("review_required", "unresolved_entry_label", f"{name}: navigation entry {ident!r} uses an accessible name the static checker cannot resolve; verify it in a browser or screen reader.")
+            elif not entry["label"]:
+                issue("errors", "empty_entry_label", f"{name}: navigation entry {ident!r} has no accessible label.")
             if entry["depth"] > 1 and entry["parent"] is None:
                 issue("review_required", "unresolved_parent", f"{name}: nested entry {ident!r} has no identifiable parent link.")
 

@@ -21,6 +21,21 @@ def data_url(content: bytes, media_type: str) -> str:
     return f"data:{media_type};base64,{payload}"
 
 
+def javascript_string(value: str) -> str:
+    """Encode JSON text so HTML cannot treat prompt content as a script close tag."""
+    encoded = json.dumps(value, ensure_ascii=False)
+    backslash_u = chr(92) + "u"
+    for character, code in [
+        ("&", "0026"),
+        ("<", "003c"),
+        (">", "003e"),
+        (chr(0x2028), "2028"),
+        (chr(0x2029), "2029"),
+    ]:
+        encoded = encoded.replace(character, backslash_u + code)
+    return encoded
+
+
 def replace_once(pattern: str, replacement: str, text: str, label: str) -> str:
     updated, count = re.subn(pattern, lambda _match: replacement, text, count=1, flags=re.S)
     if count != 1:
@@ -73,7 +88,7 @@ def main() -> None:
         "prompt preview",
     )
 
-    pattern_json = json.dumps(prompt, ensure_ascii=False)
+    pattern_json = javascript_string(prompt)
     starter = replace_once(
         r'const pattern = "(?:\\.|[^"\\])*";',
         f"const pattern = {pattern_json};",
