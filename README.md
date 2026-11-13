@@ -142,73 +142,12 @@ cp -R SKILL.md agents assets references scripts tests "$skill_target/"
 
 使用自定义 `CODEX_HOME` 时，命令会装到对应位置。当前会话没有发现新技能时，新开一个会话再查看。
 
-## 项目里有什么
+## 继续查看
 
-| 文件 | 内容 |
+| 想看什么 | 去哪里 |
 | --- | --- |
-| [技能说明](SKILL.md) | Codex 怎样找难点、选载体并把内容讲清楚 |
-| [写作与成品指南](references/authoring-standard.md) | 白话、场景、比喻、图解、阅读顺序和成品的详细做法 |
-| [理解样例](references/understanding-examples.md) | 从抽象术语展开到场景、反例、比喻边界和真实规则 |
-| [图文去重样例](references/figure-text-examples.md) | 图、图注和正文各写什么，重复内容怎样合并 |
-| [采用指南](references/adoption-guide.md) | 只借方法到其他项目时应该带走什么 |
-| [提示词源文件](assets/unfold-prompt.txt) | 可以复制给其他 AI 的制作简报 |
-| [报名表示例](assets/registration-guide.html) | 用同一个场景讲清分工、判断、补交和数量变化 |
-| [HTML 起始模板](assets/starter.html) | 需要网页排版和交互时按需采用 |
-
-## 维护
-
-<details>
-<summary><strong>运行检查</strong></summary>
-
-导航脚本和测试只使用 Python 标准库：
-
-```sh
-python3 -m unittest discover -s tests -p 'test_*.py'
-python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" .
-```
-
-只有 HTML 的目录或入口发生变化时，才对比修改前后的文件：
-
-```sh
-python3 scripts/audit_navigation.py before.html after.html --report navigation-report.json
-```
-
-返回码：`0` 表示静态检查通过；`1` 表示确定存在回退；`2` 表示需要人工复核或结构暂不支持。
-
-静态检查不证明浏览器画面、键盘操作、窄屏或打印效果，未验证的部分应照实记录。
-
-</details>
-
-<details>
-<summary><strong>修改和同步</strong></summary>
-
-在源码仓库修改、测试、提交并推送：
-
-```sh
-git status
-git add <本次修改的文件>
-git commit -m "说明这次改进"
-git push
-```
-
-仓库副本和已安装技能是两个目录。拉取或修改源码后，再执行前面的安装命令。
-
-更新提示词或写作规范后，先同步 HTML 模板，再运行测试：
-
-```sh
-python3 scripts/sync_starter.py
-python3 -m unittest discover -s tests -p 'test_*.py'
-```
-
-</details>
-
-<details>
-<summary><strong>技能触发方式</strong></summary>
-
-[agents/openai.yaml](agents/openai.yaml) 中的 `allow_implicit_invocation: true` 允许 Codex 根据任务自动选择这个技能；它不保证每条包含“解释”“知识”或“HTML”字样的请求都会触发。需要明确指定时，在提示词里写 `$unfold-studio`。
-
-</details>
-
-## 来源与边界
-
-制作方法参考了 Diátaxis 对教程和任务指南的区分、Impeccable 的 clarify 做法、Vercel 界面规则，以及 Lieflat Charts 和 Lieflat Less AI Tone 对图文分工与保留信息的讨论。这里只吸收适合中文知识整理的判断，没有复制这些项目的整套模板、脚本或语料结论。
+| 一份抽象概念怎样讲开 | [理解样例](references/understanding-examples.md) |
+| 图、图注和正文怎样分工 | [图文去重样例](references/figure-text-examples.md) |
+| 怎样写成完整教程或指南 | [写作与成品指南](references/authoring-standard.md) |
+| 页面成品能做成什么样 | [报名表示例](assets/registration-guide.html) |
+| 想从一个现成页面开始 | [HTML 起始模板](assets/starter.html) |
